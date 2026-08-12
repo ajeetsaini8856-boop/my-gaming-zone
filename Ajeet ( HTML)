@@ -1,0 +1,44 @@
+<!DOCTYPE>
+<HTML>
+<HEAD>
+<TITLE>Nested List</TITLE>
+
+<STYLE>
+BODY {background-color:RGB(255, 251, 214);}
+OL {list-style-type:lower-roman;}
+UL {list-style-type:circle;}
+LI {font-size:20px;}
+H1 {color:blue;}
+</STYLE>
+
+</HEAD>
+
+<BODY>
+
+<H1>Recipe Ingredients</H1>
+
+<UL>
+
+<LI style=color:red><B>Pancakes</B>
+
+<OL>
+<LI style=color:darkgreen>Flour
+<LI style=color:darkgreen>Milk
+<LI style=color:darkgreen>Eggs
+<LI style=color:darkgreen>Butter
+</OL>
+
+<LI style=color:red><B>Sandwiches</B>
+
+<OL style=list-style-type:upper-alpha>
+<LI style=color:darkgreen>Bread
+<LI style=color:darkgreen>Tomatoes
+<LI style=color:darkgreen>Cucumber
+<LI style=color:darkgreen>Dressing
+<LI style=color:darkgreen>Lettuce
+</OL>
+
+</UL>
+
+</BODY>
+</HTML>
